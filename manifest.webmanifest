@@ -1,0 +1,14 @@
+{
+  "name":"Kazumi",
+  "short_name":"Kazumi",
+  "lang":"fr",
+  "start_url":"./",
+  "scope":"./",
+  "display":"standalone",
+  "background_color":"#faf5ee",
+  "theme_color":"#500f21",
+  "icons":[
+    {"src":"kazumi-192.png","sizes":"192x192","type":"image/png"},
+    {"src":"kazumi-512.png","sizes":"512x512","type":"image/png"}
+  ]
+}
